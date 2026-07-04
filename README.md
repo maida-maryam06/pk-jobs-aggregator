@@ -148,19 +148,21 @@ python -m unittest test_aggregator.py -v
 ### Actual test output
 
 ```
-test_01_clean_text ... ok
-test_02_standardise_salary ... ok
-test_03_parse_date ... ok
-test_04_infer_job_type ... ok
-test_05_parse_mustakbil_card ... ok
-test_06_parse_indeed_card ... ok
-test_07_insert_new_jobs ... ok
-test_08_deduplication ... ok
-test_09_filter_keyword ... ok
-test_10_filter_location_and_salary ... ok
+test_01_clean_text (test_aggregator.TestCleaner.test_01_clean_text) ... ok
+test_02_standardise_salary (test_aggregator.TestCleaner.test_02_standardise_salary) ... ok
+test_03_parse_date (test_aggregator.TestCleaner.test_03_parse_date) ... ok
+test_04_infer_job_type (test_aggregator.TestCleaner.test_04_infer_job_type) ... ok
+test_06_parse_indeed_card (test_aggregator.TestIndeedParser.test_06_parse_indeed_card) ... ok
+test_05_parse_mustakbil_card (test_aggregator.TestMustakbilParser.test_05_parse_mustakbil_card) ... ok
+test_07_insert_new_jobs (test_aggregator.TestStorage.test_07_insert_new_jobs) ... C:\Users\SO(Liti.)\Downloads\pk-jobs-aggregator\test_aggregator.py:125: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x0000020BF8C136A0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_08_deduplication (test_aggregator.TestStorage.test_08_deduplication) ... oktest_09_filter_keyword (test_aggregator.TestStorage.test_09_filter_keyword) ... ok
+test_10_filter_location_and_salary (test_aggregator.TestStorage.test_10_filter_location_and_salary) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.041s
+Ran 10 tests in 3.423s
 
 OK
 ```
